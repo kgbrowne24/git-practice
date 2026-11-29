@@ -4,7 +4,7 @@ This repository is for practicing a basic Git workflow. It belongs to the traini
 
 ## Your task
 
-There is one typo in this sentense. Find it, fix it, and open a pull request.
+There is one typo in this sentence. Find it, fix it, and open a pull request.
 
 ## Steps
 
